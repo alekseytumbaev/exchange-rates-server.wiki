@@ -31,7 +31,7 @@ GET http://localhost:8080/rates/{date}
 ```json
 [
   {
-    "digitCode":                          //ISO цифровой код валюты
+    "digitCode": 36,                      //ISO цифровой код валюты
     "chCode": "AUD",                      //ISO символьный код
     "valuteName": "Австрийский доллар",
     "quantity": 1,                        //номинал
