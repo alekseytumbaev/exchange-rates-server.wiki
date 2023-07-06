@@ -5,7 +5,7 @@
 ### Получение курсов валют за указанную дату
 `date` - дата за которую нужно получить курс, формат - `yyyy-MM-dd`, должна быть в прошлом или настоящем.
 ```http request
-GET http://localhost:8080/rates/{date}
+GET http://localhost:8080/rates?date=2022-07-31
 ```
 * 200:
 ```json
