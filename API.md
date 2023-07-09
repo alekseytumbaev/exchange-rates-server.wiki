@@ -24,9 +24,9 @@ GET http://localhost:8080/rates?date=2022-07-31
 
 ## WebSocket
 ### Подключение к сессии
-`ws://localhost:8080/websocket`
+`ws://localhost:8080/websockets`
 ### Подписка на уведомления с изменениями курсов валют
-`ws://localhost:8080/notifications/rates-changes`
+`ws://localhost:8080/notifications/rates-updates`
 В теле содержатся валюты, курсы которых изменились:
 ```json
 [
