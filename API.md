@@ -3,7 +3,7 @@
 
 ## HTTP
 При ошибках тело ответа будет содержать объект RFC 7807
-```
+```json
 {
   "type": "about:blank",
   "title": "Bad Request",
