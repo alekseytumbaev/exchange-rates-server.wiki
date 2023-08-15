@@ -73,9 +73,9 @@ GET http://localhost:8080/rates/dynamic?from=2022-07-31&to=2023-06-16&code=AUD
 
 ## WebSocket
 ### Подключение к сессии
-`ws://localhost:8080/websockets`
+`http://localhost:8080/websockets`
 ### Подписка на уведомления с изменениями курсов валют
-`ws://localhost:8080/notifications/rates-updates`
+`http://localhost:8080/notifications/rates-updates`
 
 В теле содержатся валюты, курсы которых изменились:
 ```json
